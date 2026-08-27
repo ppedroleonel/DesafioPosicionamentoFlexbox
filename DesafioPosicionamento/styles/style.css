@@ -1,0 +1,73 @@
+img {
+    width: 200px;
+}
+
+#fantasma {
+    width: 100px;
+}
+
+.itens-extremidades {
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.itens-sem-extremidades {
+    margin-bottom: 50px;
+    background-color: aqua;
+    display: flex;
+    justify-content: space-around;
+}
+
+.itens-centro {
+    margin-bottom: 50px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+}
+
+.itens-final {
+    margin-bottom: 50px;
+    background-color: aqua;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.amarelo {
+    background-color: yellow;
+}
+
+.grupo-espacado {
+    width: 960px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.com-align-itens {
+    background-color: aqua;
+    height: 960px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.amarelo-centro {
+    width: 340px;
+}
+
+.amarelo-final {
+    width: 600px;
+}
+
+.dificuldade-alta {
+    height: 960px;
+    background-color: aqua;
+
+}
+
+.rosa-alto {
+    background-color: pink;
+
+}

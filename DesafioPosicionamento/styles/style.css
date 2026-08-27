@@ -70,10 +70,8 @@ img {
 
 }
 
-.rosa-alto {
+.rosa{
     background-color: pink;
     display: flex;
     justify-content: space-between;
 }
-
-

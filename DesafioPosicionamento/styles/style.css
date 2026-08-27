@@ -64,10 +64,16 @@ img {
 .dificuldade-alta {
     height: 960px;
     background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 
 }
 
 .rosa-alto {
     background-color: pink;
-
+    display: flex;
+    justify-content: space-between;
 }
+
+
